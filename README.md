@@ -8,6 +8,8 @@
 
 **Live on AI Studio:** https://ai.studio/apps/5c3a08c9-573f-4f22-a0ea-141aebd57b71
 
+[![Run on Google Cloud](https://deploy.cloud.google.com/button.svg)](https://deploy.cloud.google.com/?git_repo=https://github.com/26rao/FixMyArea.git)
+
 ---
 
 ## ✨ Features
