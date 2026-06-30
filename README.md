@@ -1,14 +1,6 @@
-<div align="center">
-  <img width="1200" height="475" alt="FixMyArea Banner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
-
 # 🛠️ FixMyArea — AI-Powered Civic Issue Reporting Platform
 
 > A multi-agent, AI-driven civic platform that lets citizens report local infrastructure issues, tracks them through a 6-agent Gemini AI pipeline, and gives municipal officials a full command centre with RBAC access control.
-
-**Live on AI Studio:** https://ai.studio/apps/5c3a08c9-573f-4f22-a0ea-141aebd57b71
-
-[![Run on Google Cloud](https://deploy.cloud.google.com/button.svg)](https://deploy.cloud.google.com/?git_repo=https://github.com/26rao/FixMyArea.git)
 
 ---
 
