@@ -1,0 +1,799 @@
+{
+  "issues": [
+    {
+      "id": "issue-1782808975831",
+      "title": "Garbage — Hazardous drywall and electronic dumping",
+      "description": "Sidewalk blocked completely by illegal dump containing computer cathode tubes and toxic chemical materials. This issue has been formally documented near San Francisco, CA and flagged for immediate municipal attention.",
+      "category": "garbage",
+      "status": "resolving",
+      "lat": 37.770063818893355,
+      "lng": -122.43625233236737,
+      "image": "dump_waste",
+      "severity": 6,
+      "urgencyScore": 6,
+      "reporterName": "Rakesh",
+      "assignedVolunteers": [
+        "Rakesh"
+      ],
+      "volunteerCount": 1,
+      "address": "San Francisco, CA",
+      "createdAt": "2026-06-30T08:42:55.831Z",
+      "agentLogs": [
+        {
+          "agent": "Reporter",
+          "timestamp": "2026-06-30T08:42:56.582Z",
+          "status": "completed",
+          "output": "Successfully standardized input. Category: garbage. Polished Title: \"Garbage — Hazardous drywall and electronic dumping\""
+        },
+        {
+          "agent": "Verifier",
+          "timestamp": "2026-06-30T08:42:57.189Z",
+          "status": "completed",
+          "output": "Report verified authentic (94% confidence). Reason: Verification complete. Proximity scan found no matching garbage reports within 200m. This is confirmed as a unique, active civic issue."
+        },
+        {
+          "agent": "Prioritizer",
+          "timestamp": "2026-06-30T08:42:57.805Z",
+          "status": "completed",
+          "output": "Scored Urgency: 6/10 | Severity: 6/10. Reason: Illegal dumping site with mixed organic and electronic waste creates soil toxicity risk and blocks pedestrian access. Sanitation priority level 6."
+        },
+        {
+          "agent": "Predictor",
+          "timestamp": "2026-06-30T08:42:58.417Z",
+          "status": "completed",
+          "output": "Proactive Alert: Rain will scatter lightweight debris across adjacent roadways and storm drains, compounding the remediation footprint significantly.. Predictive impact: If uncleared in 7 days, secondary dumping will compound the volume by an estimated 40%. Rodent activity and leachate soil contamination become likely."
+        },
+        {
+          "agent": "Coordinator",
+          "timestamp": "2026-06-30T08:42:59.038Z",
+          "status": "completed",
+          "output": "Matched with volunteers. Skills requested: Heavy-duty gloves, segregated waste bags, and truck assistance required. Separate recyclable electronics from organic materials to maximize diversion.. Calculated environmental offset: 12kg CO2 saved."
+        },
+        {
+          "agent": "Resolver",
+          "timestamp": "2026-06-30T08:42:59.676Z",
+          "status": "completed",
+          "output": "Drafted and queued formal complaint petition for municipal dispatch review."
+        },
+        {
+          "agent": "Verifier",
+          "timestamp": "2026-06-30T08:45:23.766Z",
+          "status": "completed",
+          "output": "AI Moderation analyzed citizen comment from Rakesh. Verdict: Approved - Civility compliance verified by GuardAgent."
+        }
+      ],
+      "verificationConfidence": 94,
+      "verificationReason": "Verification complete. Proximity scan found no matching garbage reports within 200m. This is confirmed as a unique, active civic issue.",
+      "prioritizerReason": "Illegal dumping site with mixed organic and electronic waste creates soil toxicity risk and blocks pedestrian access. Sanitation priority level 6.",
+      "predictedImpact": "If uncleared in 7 days, secondary dumping will compound the volume by an estimated 40%. Rodent activity and leachate soil contamination become likely.",
+      "weatherRisk": "Rain will scatter lightweight debris across adjacent roadways and storm drains, compounding the remediation footprint significantly.",
+      "environmentalImpact": {
+        "wasteKg": 150,
+        "co2SavedKg": 12
+      },
+      "authorityComplaint": "To: Department of Sanitation & Solid Waste Management\nDate: June 30, 2026\n\nRE: Illegal Dumping Site — Immediate Clearance and Sanitation Required\nLocation: San Francisco, CA\nGPS Coordinates: 37.770064, -122.436252\n\nDear Director,\n\nOur FixMyArea civic AI monitoring network has formally identified and flagged an active public safety concern at the above address.\n\nIncident Summary:\n- Category: GARBAGE\n- Description: Sidewalk blocked completely by illegal dump containing computer cathode tubes and toxic chemical materials.\n- AI Urgency Score: 6/10  |  Severity Score: 6/10\n- Reported by community member: Anonymous Citizen\n\nAI Risk Analysis:\nIllegal dumping site with mixed organic and electronic waste creates soil toxicity risk and blocks pedestrian access. Sanitation priority level 6.\n\nPredicted Impact (7-Day Outlook):\nIf uncleared in 7 days, secondary dumping will compound the volume by an estimated 40%. Rodent activity and leachate soil contamination become likely.\n\nWe respectfully request urgent municipal dispatch and remediation of this issue. Community volunteers have been alerted and are prepared to assist with preliminary safety markings pending your team's arrival.\n\nThank you for your prompt attention to this civic matter.\n\nSincerely,\nFixMyArea Multi-Agent Civic Dispatch System\nOperating on behalf of the local community",
+      "comments": [
+        {
+          "id": "comment-1782809123766",
+          "name": "Rakesh",
+          "text": "WHY IS THE ISSUE NOT RESOLVED YET",
+          "createdAt": "2026-06-30T08:45:23.766Z",
+          "aiStatus": "approved",
+          "moderationOutput": "Approved - Civility compliance verified by GuardAgent."
+        }
+      ]
+    },
+    {
+      "id": "issue-1782808931131",
+      "title": "Garbage — Hazardous drywall and electronic dumping",
+      "description": "Sidewalk blocked completely by illegal dump containing computer cathode tubes and toxic chemical materials. This issue has been formally documented near San Francisco, CA and flagged for immediate municipal attention.",
+      "category": "garbage",
+      "status": "resolving",
+      "lat": 37.78745858581818,
+      "lng": -122.40830570201682,
+      "image": "dump_waste",
+      "severity": 6,
+      "urgencyScore": 6,
+      "reporterName": "Rakesh",
+      "assignedVolunteers": [
+        "Rakesh"
+      ],
+      "volunteerCount": 1,
+      "address": "San Francisco, CA",
+      "createdAt": "2026-06-30T08:42:11.132Z",
+      "agentLogs": [
+        {
+          "agent": "Reporter",
+          "timestamp": "2026-06-30T08:42:12.032Z",
+          "status": "completed",
+          "output": "Successfully standardized input. Category: garbage. Polished Title: \"Garbage — Hazardous drywall and electronic dumping\""
+        },
+        {
+          "agent": "Verifier",
+          "timestamp": "2026-06-30T08:42:12.660Z",
+          "status": "completed",
+          "output": "Report verified authentic (94% confidence). Reason: Verification complete. Proximity scan found no matching garbage reports within 200m. This is confirmed as a unique, active civic issue."
+        },
+        {
+          "agent": "Prioritizer",
+          "timestamp": "2026-06-30T08:42:13.280Z",
+          "status": "completed",
+          "output": "Scored Urgency: 6/10 | Severity: 6/10. Reason: Illegal dumping site with mixed organic and electronic waste creates soil toxicity risk and blocks pedestrian access. Sanitation priority level 6."
+        },
+        {
+          "agent": "Predictor",
+          "timestamp": "2026-06-30T08:42:13.899Z",
+          "status": "completed",
+          "output": "Proactive Alert: Rain will scatter lightweight debris across adjacent roadways and storm drains, compounding the remediation footprint significantly.. Predictive impact: If uncleared in 7 days, secondary dumping will compound the volume by an estimated 40%. Rodent activity and leachate soil contamination become likely."
+        },
+        {
+          "agent": "Coordinator",
+          "timestamp": "2026-06-30T08:42:14.528Z",
+          "status": "completed",
+          "output": "Matched with volunteers. Skills requested: Heavy-duty gloves, segregated waste bags, and truck assistance required. Separate recyclable electronics from organic materials to maximize diversion.. Calculated environmental offset: 12kg CO2 saved."
+        },
+        {
+          "agent": "Resolver",
+          "timestamp": "2026-06-30T08:42:15.200Z",
+          "status": "completed",
+          "output": "Drafted and queued formal complaint petition for municipal dispatch review."
+        }
+      ],
+      "verificationConfidence": 94,
+      "verificationReason": "Verification complete. Proximity scan found no matching garbage reports within 200m. This is confirmed as a unique, active civic issue.",
+      "prioritizerReason": "Illegal dumping site with mixed organic and electronic waste creates soil toxicity risk and blocks pedestrian access. Sanitation priority level 6.",
+      "predictedImpact": "If uncleared in 7 days, secondary dumping will compound the volume by an estimated 40%. Rodent activity and leachate soil contamination become likely.",
+      "weatherRisk": "Rain will scatter lightweight debris across adjacent roadways and storm drains, compounding the remediation footprint significantly.",
+      "environmentalImpact": {
+        "wasteKg": 150,
+        "co2SavedKg": 12
+      },
+      "authorityComplaint": "To: Department of Sanitation & Solid Waste Management\nDate: June 30, 2026\n\nRE: Illegal Dumping Site — Immediate Clearance and Sanitation Required\nLocation: San Francisco, CA\nGPS Coordinates: 37.787459, -122.408306\n\nDear Director,\n\nOur FixMyArea civic AI monitoring network has formally identified and flagged an active public safety concern at the above address.\n\nIncident Summary:\n- Category: GARBAGE\n- Description: Sidewalk blocked completely by illegal dump containing computer cathode tubes and toxic chemical materials.\n- AI Urgency Score: 6/10  |  Severity Score: 6/10\n- Reported by community member: Anonymous Citizen\n\nAI Risk Analysis:\nIllegal dumping site with mixed organic and electronic waste creates soil toxicity risk and blocks pedestrian access. Sanitation priority level 6.\n\nPredicted Impact (7-Day Outlook):\nIf uncleared in 7 days, secondary dumping will compound the volume by an estimated 40%. Rodent activity and leachate soil contamination become likely.\n\nWe respectfully request urgent municipal dispatch and remediation of this issue. Community volunteers have been alerted and are prepared to assist with preliminary safety markings pending your team's arrival.\n\nThank you for your prompt attention to this civic matter.\n\nSincerely,\nFixMyArea Multi-Agent Civic Dispatch System\nOperating on behalf of the local community"
+    },
+    {
+      "id": "issue-1",
+      "title": "Critical Highway Intersection Road Erosion",
+      "description": "A massive 10-inch deep pothole has formed in the middle lane of the high-speed transit corridor. Vehicles are swerving violently into adjacent lanes to avoid tire blowouts, creating an immediate traffic collision hazard.",
+      "category": "pothole",
+      "status": "resolved",
+      "lat": 37.7885,
+      "lng": -122.4072,
+      "address": "Geary St & Stockton St, San Francisco, CA 94108",
+      "severity": 8,
+      "urgencyScore": 8,
+      "prioritizerReason": "Located in a high-speed, high-density traffic corridor. Severe risk of vehicular damage and multi-vehicle collisions if unresolved.",
+      "reporterName": "Devon Miller",
+      "volunteerCount": 3,
+      "assignedVolunteers": [
+        "Devon Miller",
+        "Elena Rostova",
+        "Marcus Chen"
+      ],
+      "verificationConfidence": 0.98,
+      "verificationReason": "Acoustic and computer vision models confirm structural asphalt failure. No duplicate active issues found within 200 meters.",
+      "predictedImpact": "Remediation reduces local traffic congestion delay by ~12% and prevents an estimated $8,500 in collective suspension damages over the next 14 days.",
+      "weatherRisk": "Low moisture risk, optimal temperature allows quick curing of cold-mix patching compound.",
+      "environmentalImpact": {
+        "wasteKg": 15,
+        "co2SavedKg": 8
+      },
+      "authorityComplaint": "To: San Francisco Department of Public Works (DPW)\nSubject: FORMAL DEMAND FOR EMERGENCY ROAD SERVICE\n\nDear Director,\n\nWe are writing to officially report a hazardous road surface defect at the intersection of Geary St & Stockton St. AI computer vision models have flagged this defect as a level 8/10 priority pothole.\n\nDescription: Deep structural asphalt erosion measuring approximately 10 inches deep. Vehicles are swerving unsafely to avoid direct impact.\n\nSincerely,\nFixMyArea AI Resolver Agent",
+      "createdAt": "2026-06-25T05:02:07.120Z",
+      "resolvedAt": "2026-06-28T05:02:07.120Z",
+      "agentLogs": [
+        {
+          "agent": "Reporter",
+          "timestamp": "2026-06-25T05:02:07.120Z",
+          "status": "completed",
+          "output": "Processed highway pothole report. Classified under potholes."
+        },
+        {
+          "agent": "Verifier",
+          "timestamp": "2026-06-25T05:04:07.120Z",
+          "status": "completed",
+          "output": "Verified. Computer vision confirms 10-inch asphalt displacement."
+        },
+        {
+          "agent": "Prioritizer",
+          "timestamp": "2026-06-25T05:07:07.120Z",
+          "status": "completed",
+          "output": "Urgency marked as 8/10 due to high transit speeds."
+        },
+        {
+          "agent": "Predictor",
+          "timestamp": "2026-06-25T05:12:07.120Z",
+          "status": "completed",
+          "output": "Forecasted substantial suspension damage costs and swerving collision risks."
+        },
+        {
+          "agent": "Coordinator",
+          "timestamp": "2026-06-25T05:32:07.120Z",
+          "status": "completed",
+          "output": "Matched with 3 road-safety volunteers to set warning cones."
+        },
+        {
+          "agent": "Resolver",
+          "timestamp": "2026-06-28T05:02:07.120Z",
+          "status": "completed",
+          "output": "Remediation verified. DPW cold-patch asphalt successfully applied."
+        }
+      ]
+    },
+    {
+      "id": "issue-2",
+      "title": "Major Water Main Pipe Burst & Plaza Flooding",
+      "description": "Underground municipal main pipe has ruptured near the shopping plaza entrance. Hundreds of gallons of clean drinking water are gushing out every minute, causing severe pedestrian displacement and threatening adjacent basements with flooding.",
+      "category": "water leak",
+      "status": "resolving",
+      "lat": 37.7599,
+      "lng": -122.4148,
+      "address": "2450 Mission St, San Francisco, CA 94110",
+      "severity": 9,
+      "urgencyScore": 9,
+      "prioritizerReason": "Severe potable water wastage coupled with structural foundation erosion risks. Classified as an active municipal emergency.",
+      "reporterName": "Sarah Jenkins",
+      "volunteerCount": 5,
+      "assignedVolunteers": [
+        "Sarah Jenkins",
+        "Thomas Alva",
+        "Devon Miller",
+        "Elena Rostova",
+        "Kenji Sato"
+      ],
+      "verificationConfidence": 0.96,
+      "verificationReason": "High-volume flow rates and thermal anomalies detected by municipal sensors. Confirmed active water main breach.",
+      "predictedImpact": "Mitigation saves over 45,000 liters of treated drinking water and avoids structural damage to 3 adjacent commercial cellars.",
+      "weatherRisk": "Light precipitation expected tomorrow will compound surface flooding, overwhelming local storm grates.",
+      "environmentalImpact": {
+        "waterSavedLiters": 35000,
+        "co2SavedKg": 30
+      },
+      "authorityComplaint": "To: San Francisco Public Utilities Commission (SFPUC)\nSubject: EMERGENCY MAIN WATER LEAK ALERT\n\nDear Service Coordinator,\n\nAn active high-volume water main rupture has been identified and verified at 2450 Mission St.\n\nFlow Rate: Estimated 120 gallons/minute.\nAction Required: Immediate dispatch of a public works team with main valve shutoff tools.\n\nSincerely,\nFixMyArea Multi-Agent Dispatch Network",
+      "createdAt": "2026-06-29T05:02:07.120Z",
+      "resolvedAt": null,
+      "agentLogs": [
+        {
+          "agent": "Reporter",
+          "timestamp": "2026-06-29T05:02:07.120Z",
+          "status": "completed",
+          "output": "Water main leak logged at Mission St plaza."
+        },
+        {
+          "agent": "Verifier",
+          "timestamp": "2026-06-29T05:05:07.120Z",
+          "status": "completed",
+          "output": "Verified. High-volume flow anomaly confirmed."
+        },
+        {
+          "agent": "Prioritizer",
+          "timestamp": "2026-06-29T05:07:07.120Z",
+          "status": "completed",
+          "output": "Severity marked as 9 due to massive ecological waste and flooding risk."
+        },
+        {
+          "agent": "Predictor",
+          "timestamp": "2026-06-29T05:12:07.120Z",
+          "status": "completed",
+          "output": "Erosion forecast warns of potential sidewalk washouts and basement leaks."
+        },
+        {
+          "agent": "Coordinator",
+          "timestamp": "2026-06-29T05:17:07.120Z",
+          "status": "completed",
+          "output": "Alerted 5 nearby emergency response volunteers. Sandbag strategies deployed."
+        }
+      ]
+    },
+    {
+      "id": "issue-3",
+      "title": "EMERGENCY: Water leak — Dripping Sprinkler Valve at Mission Plaza",
+      "description": "A small sprinkler valve on the lawn adjacent to the main plaza is dripping constantly, creating a large puddle across the pedestrian sidewalk. This issue has been formally documented near 2450 Mission St, San Francisco, CA 94110 and flagged for immediate municipal attention.",
+      "category": "water leak",
+      "status": "verified",
+      "lat": 37.7597,
+      "lng": -122.415,
+      "address": "2450 Mission St, San Francisco, CA 94110",
+      "severity": 3,
+      "urgencyScore": 3,
+      "prioritizerReason": "Minimal flow rate. Grouped as a spatial duplicate of the major adjacent main pipe break to consolidate municipal maintenance visits.",
+      "reporterName": "Thomas Alva",
+      "volunteerCount": 1,
+      "assignedVolunteers": [
+        "Thomas Alva"
+      ],
+      "verificationConfidence": 98,
+      "verificationReason": "Duplicate alert: Location and category match active issue #2. Reports have been linked to conserve dispatch bandwidth.",
+      "duplicateOf": "issue-2",
+      "createdAt": "2026-06-29T17:02:07.120Z",
+      "resolvedAt": null,
+      "agentLogs": [
+        {
+          "agent": "Prioritizer",
+          "timestamp": "2026-06-30T07:20:18.832Z",
+          "status": "thinking",
+          "output": "Evaluating severity score against public density grids and historical emergency logs..."
+        },
+        {
+          "agent": "Predictor",
+          "timestamp": "2026-06-30T07:20:18.834Z",
+          "status": "thinking",
+          "output": "Simulating surrounding water/structure failures and weather forecast integrations..."
+        },
+        {
+          "agent": "Coordinator",
+          "timestamp": "2026-06-30T07:20:18.838Z",
+          "status": "thinking",
+          "output": "Mining volunteer database and matching skills for rapid community self-healing..."
+        },
+        {
+          "agent": "Resolver",
+          "timestamp": "2026-06-30T07:20:18.840Z",
+          "status": "thinking",
+          "output": "Drafting formal municipal dispatch petitions with legal context..."
+        },
+        {
+          "agent": "Reporter",
+          "timestamp": "2026-06-30T07:20:19.459Z",
+          "status": "completed",
+          "output": "Successfully standardized input. Category: water leak. Polished Title: \"EMERGENCY: Water leak — Dripping Sprinkler Valve at Mission Plaza\""
+        },
+        {
+          "agent": "Verifier",
+          "timestamp": "2026-06-30T07:20:20.071Z",
+          "status": "completed",
+          "output": "FLAGGED AS DUPLICATE: Confirmed match with active report #issue-2. Linking threads."
+        }
+      ]
+    },
+    {
+      "id": "issue-4",
+      "title": "Severe Pavement Cave-In and Sinkhole Formation",
+      "description": "A deep, expanding sinkhole has opened in the right lane of Castro St. The opening is approximately 3 feet wide, revealing completely washed-out soil and hollow space under the remaining asphalt shell. Highly dangerous for buses and heavy vehicles.",
+      "category": "pothole",
+      "status": "resolved",
+      "lat": 37.7512,
+      "lng": -122.4348,
+      "address": "700 Castro St, San Francisco, CA 94114",
+      "severity": 9,
+      "urgencyScore": 10,
+      "prioritizerReason": "Extreme risk of catastrophic road collapse under public transit bus load. Urgently requires heavy structural backfill and safety barricades.",
+      "reporterName": "Elena Rostova",
+      "volunteerCount": 1,
+      "assignedVolunteers": [
+        "Elena Rostova"
+      ],
+      "verificationConfidence": 0.99,
+      "verificationReason": "Asphalt cave-in confirmed via depth-shadow modeling.",
+      "predictedImpact": "Prevents collapse accidents, utility line breakages (sewer/gas running directly below), and major municipal liability claims.",
+      "weatherRisk": "Upcoming morning fog limits vehicular sightlines; sinkhole is currently invisible from 40 feet away at night.",
+      "environmentalImpact": {
+        "wasteKg": 80,
+        "co2SavedKg": 12
+      },
+      "createdAt": "2026-06-29T21:02:07.120Z",
+      "resolvedAt": "2026-06-30T06:31:55.806Z",
+      "agentLogs": [
+        {
+          "agent": "Reporter",
+          "timestamp": "2026-06-29T21:02:07.120Z",
+          "status": "completed",
+          "output": "Sinkhole detected at 700 Castro St. Categorized as critical road failure."
+        },
+        {
+          "agent": "Verifier",
+          "timestamp": "2026-06-29T21:04:07.120Z",
+          "status": "completed",
+          "output": "Verified critical erosion. Sub-layer washouts are highly likely."
+        },
+        {
+          "agent": "Prioritizer",
+          "timestamp": "2026-06-29T21:07:07.120Z",
+          "status": "completed",
+          "output": "Assigned severity 9, urgency 10/10. Threat level is catastrophic."
+        },
+        {
+          "agent": "Resolver",
+          "timestamp": "2026-06-30T06:31:55.806Z",
+          "status": "completed",
+          "output": "Issue successfully resolved. Municipal resolution dispatched and community confirmed."
+        }
+      ]
+    },
+    {
+      "id": "issue-5",
+      "title": "Commercial Scale Hazardous Electronics & Debris Dumping",
+      "description": "A large truckload of illegal commercial waste has been dumped along the sidewalk and bicycle lane. Includes multiple old CRT monitors, broken drywalls, and chemical batteries blocking pedestrian pathways.",
+      "category": "garbage",
+      "status": "coordinated",
+      "lat": 37.7815,
+      "lng": -122.4182,
+      "address": "540 O'Farrell St, San Francisco, CA 94102",
+      "severity": 7,
+      "urgencyScore": 7,
+      "prioritizerReason": "Presence of hazardous heavy metals (lead, mercury in CRT glass) poses direct environmental contamination risks. Active lane blockage.",
+      "reporterName": "Elena Rostova",
+      "volunteerCount": 4,
+      "assignedVolunteers": [
+        "Elena Rostova",
+        "Thomas Alva",
+        "Sarah Jenkins",
+        "Devon Miller"
+      ],
+      "verificationConfidence": 0.96,
+      "verificationReason": "Computer vision identifies multiple electronic tube displays and gypsum dust piles, confirming heavy e-waste classification.",
+      "predictedImpact": "Sorts and secures recyclable components, diverting ~150kg of leaded glass from landfills and saving soil runoff toxicity.",
+      "weatherRisk": "Dry wind prevents loose toxic drywall dust from blowing into local restaurant dining areas.",
+      "environmentalImpact": {
+        "wasteKg": 250,
+        "co2SavedKg": 20
+      },
+      "createdAt": "2026-06-29T11:02:07.120Z",
+      "resolvedAt": null,
+      "agentLogs": [
+        {
+          "agent": "Reporter",
+          "timestamp": "2026-06-29T11:02:07.120Z",
+          "status": "completed",
+          "output": "Processed illegal dumping report. Classified under garbage/e-waste."
+        },
+        {
+          "agent": "Verifier",
+          "timestamp": "2026-06-29T11:05:07.121Z",
+          "status": "completed",
+          "output": "Verified. Identified electronic waste (CRT glass) which poses toxic chemical hazards."
+        },
+        {
+          "agent": "Prioritizer",
+          "timestamp": "2026-06-29T11:07:07.121Z",
+          "status": "completed",
+          "output": "Urgency set to 7. Major blockage of bicycle lane and eco-toxin hazard."
+        },
+        {
+          "agent": "Predictor",
+          "timestamp": "2026-06-29T11:12:07.121Z",
+          "status": "completed",
+          "output": "Forecasted chemical spill risks to surrounding soil if rain occurs."
+        },
+        {
+          "agent": "Coordinator",
+          "timestamp": "2026-06-29T11:42:07.121Z",
+          "status": "completed",
+          "output": "Matched with 4 volunteer cleanup specialists. Eco metrics calculated."
+        }
+      ]
+    },
+    {
+      "id": "issue-6",
+      "title": "Broken Light Fixture at Busy School Zone Crossing",
+      "description": "The overhead street luminaire directly above the primary school crosswalk is completely out. With foggy mornings, school children crossing are invisible to vehicles turning from the main avenue.",
+      "category": "streetlight",
+      "status": "resolving",
+      "lat": 37.7485,
+      "lng": -122.4182,
+      "address": "3300 Mission St, San Francisco, CA 94110",
+      "severity": 8,
+      "urgencyScore": 8,
+      "prioritizerReason": "High-risk pedestrian crossing zone used by minors. Low-visibility morning conditions amplify collision potential.",
+      "reporterName": "Kenji Sato",
+      "volunteerCount": 2,
+      "assignedVolunteers": [
+        "Kenji Sato",
+        "Devon Miller"
+      ],
+      "verificationConfidence": 0.93,
+      "verificationReason": "Grid telemetry confirms zero power consumption on smart node SL-3300. Light source is dead.",
+      "predictedImpact": "Restores crosswalk safety for ~150 elementary school students during early morning drop-off.",
+      "weatherRisk": "Heavy coastal fog will reduce visibility to under 40 feet during school commute hours.",
+      "environmentalImpact": {
+        "co2SavedKg": 5
+      },
+      "createdAt": "2026-06-29T14:02:07.121Z",
+      "resolvedAt": null,
+      "agentLogs": [
+        {
+          "agent": "Reporter",
+          "timestamp": "2026-06-29T14:02:07.121Z",
+          "status": "completed",
+          "output": "School zone lighting issue logged."
+        },
+        {
+          "agent": "Verifier",
+          "timestamp": "2026-06-29T14:05:07.121Z",
+          "status": "completed",
+          "output": "Verified. Luminaire is burned out."
+        },
+        {
+          "agent": "Prioritizer",
+          "timestamp": "2026-06-29T14:07:07.121Z",
+          "status": "completed",
+          "output": "Urgency marked as 8 due to active school zone risk profile."
+        }
+      ]
+    },
+    {
+      "id": "issue-7",
+      "title": "Smashed Streetlight along Dark Park Walking Trail",
+      "description": "The light fixture near the lake path has been vandalized and shattered, leaving a long stretch of the walking and biking trail in absolute pitch darkness after sunset.",
+      "category": "streetlight",
+      "status": "coordinated",
+      "lat": 37.7681,
+      "lng": -122.4851,
+      "address": "Golden Gate Park Path, San Francisco, CA 94121",
+      "severity": 5,
+      "urgencyScore": 5,
+      "prioritizerReason": "Security concern on a popular recreational pathway used by late-evening runners and dog walkers.",
+      "reporterName": "Marcus Chen",
+      "volunteerCount": 2,
+      "assignedVolunteers": [
+        "Marcus Chen",
+        "Elena Rostova"
+      ],
+      "verificationConfidence": 0.91,
+      "verificationReason": "Physical lens damage confirmed via user photo upload metadata.",
+      "predictedImpact": "Restores neighborhood security rating and prevents crime/trip accidents along the unlit path.",
+      "weatherRisk": "Dense fog will render the path completely impassable without external trail lighting.",
+      "environmentalImpact": {
+        "co2SavedKg": 3
+      },
+      "createdAt": "2026-06-29T09:02:07.121Z",
+      "resolvedAt": null,
+      "agentLogs": [
+        {
+          "agent": "Reporter",
+          "timestamp": "2026-06-29T09:02:07.121Z",
+          "status": "completed",
+          "output": "Park path streetlight outage logged."
+        },
+        {
+          "agent": "Verifier",
+          "timestamp": "2026-06-29T09:05:07.121Z",
+          "status": "completed",
+          "output": "Verified broken fixture. No secondary active lights within range."
+        },
+        {
+          "agent": "Coordinator",
+          "timestamp": "2026-06-29T10:02:07.121Z",
+          "status": "completed",
+          "output": "Assigned 2 safety volunteers to guide pedestrians and tag fixture."
+        }
+      ]
+    },
+    {
+      "id": "issue-8",
+      "title": "Clogged Storm Drain Causing Street & Sidewalk Flooding",
+      "description": "A massive accumulation of autumn leaves, plastic bags, and street sludge has completely sealed the storm sewer grate. Runoff water has backed up, flooding the entire crosswalk and spilling into local shops.",
+      "category": "water leak",
+      "status": "reported",
+      "lat": 37.7612,
+      "lng": -122.4211,
+      "address": "850 Valencia St, San Francisco, CA 94110",
+      "severity": 6,
+      "urgencyScore": 7,
+      "prioritizerReason": "Direct risk of water damage to high-density commercial retail basements along the shopping corridor.",
+      "reporterName": "Thomas Alva",
+      "volunteerCount": 1,
+      "assignedVolunteers": [
+        "Thomas Alva"
+      ],
+      "verificationConfidence": 0.94,
+      "verificationReason": "Blocked drain grate visible in high-contrast camera feeds.",
+      "predictedImpact": "Prevents urban sewer backup contamination and stops floodwater ingress into 2 retail basements.",
+      "weatherRisk": "Incoming light drizzle will cause the standing pool to expand by another 5 feet if the grate remains sealed.",
+      "environmentalImpact": {
+        "waterSavedLiters": 5000,
+        "co2SavedKg": 6
+      },
+      "createdAt": "2026-06-29T23:02:07.121Z",
+      "resolvedAt": null,
+      "agentLogs": [
+        {
+          "agent": "Reporter",
+          "timestamp": "2026-06-29T23:02:07.121Z",
+          "status": "completed",
+          "output": "Storm drain blockage logged at Valencia St."
+        },
+        {
+          "agent": "Verifier",
+          "timestamp": "2026-06-29T23:04:07.121Z",
+          "status": "completed",
+          "output": "Verified blockages. Clear visual match with heavy leaf collection."
+        }
+      ]
+    },
+    {
+      "id": "issue-9",
+      "title": "Dangerous Industrial Tire Dumping in Commercial Alleyway",
+      "description": "Over 40 large commercial truck tires have been dumped in a massive pile behind the warehouse. This heap blocks secondary fire exits and acts as a high-risk fuel source for potential toxic arson fires.",
+      "category": "garbage",
+      "status": "prioritized",
+      "lat": 37.7538,
+      "lng": -122.4112,
+      "address": "1200 Potrero Ave, San Francisco, CA 94110",
+      "severity": 7,
+      "urgencyScore": 6,
+      "prioritizerReason": "Tires pose severe toxic fire risks (releasing thick chemical soot) and obstruct safety emergency exits.",
+      "reporterName": "Devon Miller",
+      "volunteerCount": 2,
+      "assignedVolunteers": [
+        "Devon Miller",
+        "Sarah Jenkins"
+      ],
+      "verificationConfidence": 0.97,
+      "verificationReason": "Volumetric count models verify 40+ passenger and commercial truck tires.",
+      "predictedImpact": "Safe removal blocks toxic chemical fire hazards and halts standing-water mosquito breeding cycles.",
+      "weatherRisk": "Low rain risk, but high ambient heat increases spontaneous combustion risk in stacked tire cores.",
+      "environmentalImpact": {
+        "wasteKg": 400,
+        "co2SavedKg": 28
+      },
+      "createdAt": "2026-06-29T05:02:07.121Z",
+      "resolvedAt": null,
+      "agentLogs": [
+        {
+          "agent": "Reporter",
+          "timestamp": "2026-06-29T05:02:07.121Z",
+          "status": "completed",
+          "output": "Illegal tire heap logged at Howard St alley."
+        },
+        {
+          "agent": "Verifier",
+          "timestamp": "2026-06-29T05:05:07.121Z",
+          "status": "completed",
+          "output": "Verified. Multiple industrial tires confirmed."
+        },
+        {
+          "agent": "Prioritizer",
+          "timestamp": "2026-06-29T05:07:07.121Z",
+          "status": "completed",
+          "output": "Assigned Urgency Score 6. Emergency exit blockage verified."
+        }
+      ]
+    },
+    {
+      "id": "issue-10",
+      "title": "Flickering and Sparking Commercial Alley Streetlight",
+      "description": "The overhead street lamp in the alleyway is flickering violently and throwing visible electrical sparks onto the brick wall. The alley is a dark pedestrian path behind active retail shops.",
+      "category": "streetlight",
+      "status": "reported",
+      "lat": 37.7745,
+      "lng": -122.4205,
+      "address": "1050 Market St, San Francisco, CA 94102",
+      "severity": 6,
+      "urgencyScore": 6,
+      "prioritizerReason": "Electrical hazard due to damaged wiring harness or transformer, coupled with public security risks in a dark alley.",
+      "reporterName": "Marcus Chen",
+      "volunteerCount": 1,
+      "assignedVolunteers": [
+        "Marcus Chen"
+      ],
+      "verificationConfidence": 0.88,
+      "verificationReason": "Erratic grid feedback loop and high-voltage frequency spikes reported at fixture node.",
+      "predictedImpact": "Prevents electrical short fire risk and restores visual surveillance safety for surrounding shop owners.",
+      "weatherRisk": "Moist air or fog could bridge the short circuit, causing a complete transformer blowout.",
+      "environmentalImpact": {
+        "co2SavedKg": 2
+      },
+      "createdAt": "2026-06-30T02:02:07.121Z",
+      "resolvedAt": null,
+      "agentLogs": [
+        {
+          "agent": "Reporter",
+          "timestamp": "2026-06-30T02:02:07.121Z",
+          "status": "completed",
+          "output": "Flickering lamp logged behind Market St storefronts."
+        },
+        {
+          "agent": "Verifier",
+          "timestamp": "2026-06-30T02:05:07.121Z",
+          "status": "completed",
+          "output": "Verified broken circuit node. Volts dropping intermittently."
+        }
+      ]
+    }
+  ],
+  "leaderboard": [
+    {
+      "name": "Devon Miller",
+      "points": 950,
+      "resolvedCount": 15,
+      "badges": [
+        "First Responder",
+        "Waste Warrior",
+        "Hydrologist"
+      ]
+    },
+    {
+      "name": "Elena Rostova",
+      "points": 870,
+      "resolvedCount": 12,
+      "badges": [
+        "First Responder",
+        "Eco-Hero",
+        "Pothole Patroller"
+      ]
+    },
+    {
+      "name": "Sarah Jenkins",
+      "points": 580,
+      "resolvedCount": 8,
+      "badges": [
+        "Pothole Patroller",
+        "Hydrologist"
+      ]
+    },
+    {
+      "name": "Thomas Alva",
+      "points": 410,
+      "resolvedCount": 6,
+      "badges": [
+        "Energy Guard"
+      ]
+    },
+    {
+      "name": "Marcus Chen",
+      "points": 350,
+      "resolvedCount": 5,
+      "badges": [
+        "Pothole Patroller"
+      ]
+    },
+    {
+      "name": "admin",
+      "points": 100,
+      "resolvedCount": 0,
+      "badges": [
+        "Community Member"
+      ]
+    },
+    {
+      "name": "Rakesh",
+      "points": 100,
+      "resolvedCount": 0,
+      "badges": [
+        "Municipal Official"
+      ]
+    }
+  ],
+  "challenges": [
+    {
+      "id": "ch-1",
+      "title": "Weekend Waste Cleanup",
+      "description": "Collect a combined total of 250kg of trash from reported sites.",
+      "points": 300,
+      "progress": 215,
+      "maxProgress": 250,
+      "completed": false,
+      "category": "garbage"
+    },
+    {
+      "id": "ch-2",
+      "title": "Leak Plugger Marathon",
+      "description": "Report or coordinate resolution on 5 active water leaks.",
+      "points": 500,
+      "progress": 3,
+      "maxProgress": 5,
+      "completed": false,
+      "category": "water leak"
+    },
+    {
+      "id": "ch-3",
+      "title": "Pothole Guardian",
+      "description": "Resolve 3 dangerous street potholes.",
+      "points": 400,
+      "progress": 3,
+      "maxProgress": 3,
+      "completed": true,
+      "category": "pothole"
+    },
+    {
+      "id": "ch-4",
+      "title": "Night Illuminator",
+      "description": "Identify and resolve 5 streetlight failures to secure dark walkways.",
+      "points": 250,
+      "progress": 1,
+      "maxProgress": 5,
+      "completed": false,
+      "category": "streetlight"
+    }
+  ]
+}

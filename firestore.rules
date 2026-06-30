@@ -1,0 +1,45 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ── Issues collection ─────────────────────────────────────────────────────
+    // Anyone can read issues (public civic data).
+    // Only authenticated users can create new issues.
+    // Only the original reporter or a municipal user can update an existing issue.
+    match /issues/{issueId} {
+      allow read: if true;
+      allow create: if request.auth != null
+        && request.resource.data.keys().hasAll(['title', 'description', 'category', 'lat', 'lng', 'address', 'reporterName', 'status', 'createdAt'])
+        && request.resource.data.title is string
+        && request.resource.data.title.size() > 0
+        && request.resource.data.title.size() <= 200;
+      allow update: if request.auth != null && (
+        // Reporter can update their own issue
+        resource.data.reporterName == request.auth.token.name ||
+        // Or the user has municipal role in Firestore
+        exists(/databases/$(database)/documents/users/$(request.auth.uid)) &&
+        get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'municipal'
+      );
+      allow delete: if false; // Issues are never deleted via client
+    }
+
+    // ── Users collection ──────────────────────────────────────────────────────
+    // Authenticated users can read and write their own profile only.
+    match /users/{userId} {
+      allow read: if request.auth != null;
+      allow write: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // ── Leaderboard & Challenges ──────────────────────────────────────────────
+    // Read-only from the client. All writes come from the server backend.
+    match /leaderboard/{docId} {
+      allow read: if true;
+      allow write: if false;
+    }
+
+    match /challenges/{docId} {
+      allow read: if true;
+      allow write: if false;
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "FixMyArea",
+  "description": "An agentic hyperlocal civic platform to report, verify, prioritize, and resolve community issues.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
