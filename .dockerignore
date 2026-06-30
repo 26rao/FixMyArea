@@ -1,0 +1,16 @@
+node_modules
+.git
+.gitignore
+.vscode
+.qodo
+README.md
+description.md
+src
+server.ts
+tsconfig.json
+vite.config.ts
+walkthrough.md
+implementation_plan.md
+task.md
+.env.local
+.env.example

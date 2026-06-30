@@ -24,7 +24,7 @@ const firestoreDb = initFirestore(firebaseApp, "ai-studio-fixmyarea-5c3a08c9-573
 
 
 const app = express();
-const PORT = 3000;
+const PORT = process.env.PORT ? parseInt(process.env.PORT) : 3000;
 
 app.use(express.json({ limit: '10mb' }));
 
